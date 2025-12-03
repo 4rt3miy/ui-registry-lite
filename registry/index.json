@@ -1,0 +1,12 @@
+[
+  {
+    "name": "theme",
+    "type": "theme",
+    "description": "Green primary palette with Quicksand font; ships Tailwind + global CSS snippets.",
+    "files": [
+      "theme/tailwind.config.snippet.js",
+      "theme/globals.css",
+      "theme/README.md"
+    ]
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "resources": [
+    {
+      "uri": "file://registry/index.json",
+      "description": "shadcn/ui registry index (green + Quicksand theme)"
+    },
+    {
+      "uri": "file://registry/theme/tailwind.config.snippet.js",
+      "description": "Tailwind snippet for the theme"
+    },
+    {
+      "uri": "file://registry/theme/globals.css",
+      "description": "Global CSS for Quicksand font and primary colors"
+    },
+    {
+      "uri": "file://registry/theme/README.md",
+      "description": "Theme application instructions"
+    }
+  ]
+}

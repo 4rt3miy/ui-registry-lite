@@ -2,11 +2,33 @@
   {
     "name": "theme",
     "type": "theme",
-    "description": "Green primary palette with Quicksand font; ships Tailwind + global CSS snippets.",
+    "description": "Green primary palette with Quicksand font; Tailwind v3/v4 assets and install guide.",
     "files": [
-      "theme/tailwind.config.snippet.js",
+      "theme/tailwind.config.v3.snippet.js",
+      "theme/tailwind.config.v4.snippet.css",
       "theme/globals.css",
-      "theme/README.md"
-    ]
+      "theme/globals.v4.css",
+      "theme/README.md",
+      "theme/INSTALL.md"
+    ],
+    "dependencies": [],
+    "compatibility": {
+      "tailwind": ["v3", "v4"]
+    },
+    "fileDescriptions": {
+      "theme/tailwind.config.v3.snippet.js": "Tailwind v3 configuration snippet (JS/TS merge)",
+      "theme/tailwind.config.v4.snippet.css": "Tailwind v4 configuration using @theme",
+      "theme/globals.css": "Global CSS (v3) with Quicksand font + primary color variables",
+      "theme/globals.v4.css": "Global CSS (v4) with Quicksand font + RGB variables",
+      "theme/INSTALL.md": "Step-by-step install for v3/v4"
+    },
+    "install": {
+      "guide": "theme/INSTALL.md",
+      "targets": {
+        "tailwindConfig": ["tailwind.config.js", "tailwind.config.ts", "tailwind.config.mjs"],
+        "globalCss": ["app/globals.css", "src/index.css"]
+      }
+    },
+    "version": "1.1.0"
   }
 ]

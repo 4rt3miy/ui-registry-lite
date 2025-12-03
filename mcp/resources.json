@@ -13,6 +13,22 @@
       "description": "Global CSS for Quicksand font and primary colors"
     },
     {
+      "uri": "file://registry/theme/globals.v4.css",
+      "description": "Global CSS for Tailwind v4 (RGB vars + Quicksand)"
+    },
+    {
+      "uri": "file://registry/theme/tailwind.config.v3.snippet.js",
+      "description": "Tailwind v3 config snippet"
+    },
+    {
+      "uri": "file://registry/theme/tailwind.config.v4.snippet.css",
+      "description": "Tailwind v4 @theme snippet"
+    },
+    {
+      "uri": "file://registry/theme/INSTALL.md",
+      "description": "Install guide with version detection"
+    },
+    {
       "uri": "file://registry/theme/README.md",
       "description": "Theme application instructions"
     }

@@ -1,12 +1,14 @@
 # Theme: Green + Quicksand
 
-This entry provides Tailwind and CSS snippets to set a green primary palette and the Quicksand font.
+Tailwind v3/v4 snippets for green primary and Quicksand font.
 
-## How to apply
-1) Merge `tailwind.config.snippet.js` into your Tailwind config (or spread the `theme.extend` block).
-2) Add `globals.css` contents to your global stylesheet (or import it directly).
-3) Run `npx shadcn@latest add theme` pointing to the registry index.
+## Files
+- `tailwind.config.v3.snippet.js` — merge into `tailwind.config.*` (v3).
+- `tailwind.config.v4.snippet.css` — import into Tailwind v4 config (`@theme` block).
+- `globals.css` — global styles for v3.
+- `globals.v4.css` — global styles for v4.
+- `INSTALL.md` — step-by-step install with version detection.
 
 ## Expected tokens
-- Tailwind `primary` color: `#22c55e` with `foreground` `#052e16`.
-- Base font: `Quicksand`, falling back to system sans.
+- Primary color: `#22c55e` (foreground `#052e16`).
+- Base font: Quicksand (Google Fonts) with system fallbacks.

@@ -26,7 +26,7 @@ Copy/paste this into your vibecoder to initialize with the theme:
 Please initialize shadcn/ui using this registry:
 https://raw.githubusercontent.com/4rt3miy/ui-registry-lite/main/registry/index.json
 Then run: npx shadcn@latest add theme
-Apply the theme by merging registry/theme/tailwind.config.snippet.js into tailwind.config.* and importing registry/theme/globals.css in your global stylesheet (e.g., app/globals.css or src/index.css).
+Detect Tailwind version (npm ls tailwindcss). If v3: merge registry/theme/tailwind.config.v3.snippet.js into tailwind.config.* and import registry/theme/globals.css. If v4: import registry/theme/tailwind.config.v4.snippet.css in your Tailwind v4 config and import registry/theme/globals.v4.css in your global stylesheet (e.g., app/globals.css or src/index.css).
 Primary color should be green (#22c55e) and the base font should be Quicksand.
 ```
 

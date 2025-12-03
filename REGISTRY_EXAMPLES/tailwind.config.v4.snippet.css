@@ -1,0 +1,6 @@
+/* Tailwind CSS v4 snippet using @theme */
+@theme {
+  --color-primary: #22c55e;
+  --color-primary-foreground: #052e16;
+  --font-sans: "Quicksand", ui-sans-serif, system-ui, sans-serif;
+}

@@ -29,3 +29,8 @@ Then run: npx shadcn@latest add theme
 Apply the theme by merging registry/theme/tailwind.config.snippet.js into tailwind.config.* and importing registry/theme/globals.css in your global stylesheet (e.g., app/globals.css or src/index.css).
 Primary color should be green (#22c55e) and the base font should be Quicksand.
 ```
+
+## Additional docs
+- `REGISTRY_RECOMMENDATIONS.md`: structure, metadata, and versioning recommendations (v3/v4).
+- `REGISTRY_EXAMPLES/`: enhanced index metadata, Tailwind v3/v4 snippets, globals, and INSTALL template.
+- `REGISTRY_QUICK_REFERENCE.md`: quick issues/priorities/migration checklist.

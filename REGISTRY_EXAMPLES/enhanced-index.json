@@ -1,0 +1,23 @@
+[
+  {
+    "name": "theme",
+    "type": "theme",
+    "description": "Green primary + Quicksand font",
+    "files": [
+      "theme/tailwind.config.v3.snippet.js",
+      "theme/globals.css",
+      "theme/tailwind.config.v4.snippet.css",
+      "theme/globals.v4.css",
+      "theme/INSTALL.md"
+    ],
+    "dependencies": [],
+    "compatibility": {
+      "tailwind": ["v3", "v4"]
+    },
+    "installTargets": {
+      "tailwindConfig": ["tailwind.config.js", "tailwind.config.ts"],
+      "globalCss": ["app/globals.css", "src/index.css"]
+    },
+    "version": "1.0.0"
+  }
+]
